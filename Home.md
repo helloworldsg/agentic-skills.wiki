@@ -21,3 +21,7 @@ Each digest is saved as a date-named page (e.g., `2026-04-27`). Browse them via 
 ### Recent Digests
 
 - [2026-04-27](2026-04-27)
+
+## Reference Guides
+
+- [Prompting Best Practices & Token Optimization](Prompting-Best-Practices-and-Token-Optimization) — Comprehensive guide covering prompting frameworks (KERNEL, system design, CoT, gaslighting techniques), small/weak LLM model optimization (CoT, budget forcing, few-shot, decomposition, self-consistency), and token cost reduction (tool search, caching, pre-compiled wikis, model routing)
