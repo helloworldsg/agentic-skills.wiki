@@ -1,1 +1,23 @@
-Welcome to the agentic-skills wiki!
+# Agentic Skills Wiki
+
+> Daily digest of AI coding agent news, best practices, and tool updates.
+> Maintained by [Hermes](https://github.com/helloworldsg/agentic-skills) automated digest.
+
+## About
+
+This wiki serves as a knowledge base for AI coding agents best practices and news, curated daily. Content is automatically updated from our daily AI agents digest, which monitors:
+
+- **Simon Willison's blog** — AI/Python/web dev insights
+- **Claude Code releases** — Anthropic's CLI agent
+- **Anthropic Blog & Engineering** — Research and engineering posts
+- **Hacker News** — Top stories about coding agents
+- **Reddit** — r/ClaudeAI, r/ChatGPTCoding, r/Cursor
+- **Aider changelog** — AI pair programming tool updates
+
+## Daily Digests
+
+Each digest is saved as a date-named page (e.g., `2026-04-27`). Browse them via the sidebar or the list below.
+
+### Recent Digests
+
+_(Digests will appear here automatically)_
