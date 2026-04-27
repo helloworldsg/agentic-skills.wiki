@@ -20,4 +20,4 @@ Each digest is saved as a date-named page (e.g., `2026-04-27`). Browse them via 
 
 ### Recent Digests
 
-_(Digests will appear here automatically)_
+- [2026-04-27](2026-04-27)
