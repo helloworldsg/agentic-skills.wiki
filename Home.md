@@ -20,6 +20,7 @@ Each digest is saved as a date-named page (e.g., `2026-04-27`). Browse them via 
 
 ### Recent Digests
 
+- [2026-05-26 Digest](2026-05-26)
 - [2026-05-25 Digest](2026-05-25)
 - [2026-05-24 Digest](2026-05-24)
 - [2026-05-23 Digest](2026-05-23)
